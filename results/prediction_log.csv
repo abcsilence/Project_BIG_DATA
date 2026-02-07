@@ -1,0 +1,2 @@
+timestamp,route,direction,from_stop,to_stop,distance_km,departure_hour,predicted_runtime,lr_prediction,dt_prediction,gbt_prediction,ensemble_avg,confidence_interval,quality
+2026-02-06 22:02:22.424594,303,inbound,"Bushey, Herkomer Road (S-bound)",Denham Avenue,13.11212622164457,12,6.4862464985994395,36.32567760199361,6.777777777777778,8.785631465751088,14.59383333603048,6.15-6.82,⚠️  Longer journey
